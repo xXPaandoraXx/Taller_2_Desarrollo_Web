@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Restaurante La Brasa – Reservas en línea." />
+  <title>La Brasa | Restaurante</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+  <header>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio" aria-labelledby="titulo-hero">
+      <h1 id="titulo-hero">Bienvenido a La Brasa</h1>
+      <p>Sabor auténtico en cada plato.</p>
+      <a href="#reservas">Reservar mesa</a>
+    </section>
+
+    <section id="menu" aria-labelledby="titulo-menu">
+      <h2 id="titulo-menu">Nuestro Menú</h2>
+
+      <article>
+        <h3>Lomo a la brasa</h3>
+        <p>Con chimichurri casero y papas al romero.</p>
+        <data value="18.90">$18.90</data>
+      </article>
+
+      <article>
+        <h3>Pollo al ajillo</h3>
+        <p>Marinado en ajo y limón con arroz blanco.</p>
+        <data value="12.50">$12.50</data>
+      </article>
+
+    </section>
+
+    <section id="reservas" aria-labelledby="titulo-reservas">
+      <h2 id="titulo-reservas">Reserva tu mesa</h2>
+
+      <form action="/reservas" method="POST" novalidate>
+
+        <fieldset>
+          <legend>Datos personales</legend>
+
+          <p>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name" />
+          </p>
+
+          <p>
+            <label for="email">Correo</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel" />
+          </p>
+
+        </fieldset>
+
+        <fieldset>
+          <legend>Detalles de la reserva</legend>
+
+          <p>
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required />
+          </p>
+
+          <p>
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora" min="12:00" max="22:00" required />
+          </p>
+
+          <p>
+            <label for="personas">Personas</label>
+            <select id="personas" name="personas" required>
+              <option value="">Selecciona</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5 o más</option>
+            </select>
+          </p>
+
+        </fieldset>
+
+        <button type="submit">Confirmar reserva</button>
+
+      </form>
+    </section>
+
+    <section id="contacto" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+
+      <address>
+        <p>Guayaquil, Ecuador</p>
+        <p><a href="tel:+593999999999">+593 99 999 9999</a></p>
+        <p><a href="mailto:info@labrasa.com">info@labrasa.com</a></p>
+      </address>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <small>&copy; 2025 La Brasa</small>
+  </footer>
+
+</body>
+</html>

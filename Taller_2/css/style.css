@@ -1,0 +1,224 @@
+/* ==============================
+   RESET BÁSICO
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==============================
+   VARIABLES
+============================== */
+:root {
+  --color-primario: #b5451b;
+  --color-fondo: #fdf6ee;
+  --color-texto: #2c2c2c;
+  --color-gris: #666;
+  --color-borde: #ddd;
+  --fuente: 'Georgia', serif;
+}
+
+/* ==============================
+   BASE
+============================== */
+body {
+  font-family: var(--fuente);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+/* ==============================
+   HEADER Y NAV
+============================== */
+header {
+  background-color: var(--color-primario);
+  padding: 1rem 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   MAIN Y SECCIONES
+============================== */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primario);
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-primario);
+  border-bottom: 2px solid var(--color-primario);
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+p {
+  margin-bottom: 0.5rem;
+  color: var(--color-gris);
+}
+
+a {
+  color: var(--color-primario);
+}
+
+/* ==============================
+   HERO – botón de reserva
+============================== */
+#inicio a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  background-color: var(--color-primario);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+#inicio a:hover {
+  opacity: 0.85;
+}
+
+/* ==============================
+   MENÚ – artículos
+============================== */
+article {
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #fff;
+}
+
+article data {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--color-primario);
+}
+
+/* ==============================
+   FORMULARIO
+============================== */
+fieldset {
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 0.5rem;
+  color: var(--color-texto);
+}
+
+/* cada campo envuelto en <p> */
+form p {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: var(--color-texto);
+}
+
+input,
+select,
+textarea {
+  padding: 0.5rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: var(--fuente);
+  background-color: #fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--color-primario);
+  border-color: transparent;
+}
+
+button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  background-color: var(--color-primario);
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  opacity: 0.85;
+}
+
+/* ==============================
+   CONTACTO
+============================== */
+address {
+  font-style: normal;
+  line-height: 2;
+}
+
+address a {
+  text-decoration: none;
+}
+
+address a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: var(--color-primario);
+  color: #fff;
+}
+
+footer small {
+  font-size: 0.85rem;
+}
